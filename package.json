@@ -1,0 +1,43 @@
+{
+  "name": "bybit-testnet-demo-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bybit V5 Testnet and Demo Trading examples in TypeScript with the Siebly bybit-api SDK.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "quickstart": "tsx src/01-quickstart.ts",
+    "clients": "tsx src/02-clients-setup.ts",
+    "market": "tsx src/03-market-data.ts",
+    "order": "tsx src/04-order-lifecycle.ts",
+    "streams": "tsx src/05-websocket-streams.ts",
+    "env": "tsx src/06-env-switch.ts"
+  },
+  "keywords": [
+    "bybit",
+    "bybit-testnet",
+    "bybit-demo-trading",
+    "bybit-v5-api",
+    "bybit-api",
+    "typescript",
+    "nodejs",
+    "bybit-sdk",
+    "siebly"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "bybit-api": "4.10.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harbourlark/bybit-testnet-demo-typescript.git"
+  }
+}
